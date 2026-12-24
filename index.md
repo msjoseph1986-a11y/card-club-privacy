@@ -1,19 +1,19 @@
-# Privacy Policy — Card Club
+# Privacy Policy — Fifty-Two Cards
 
-**Effective date:** 18 November 2026
-**App:** Card Club – Classic Card Games
+**Effective date:** 24 December 2026
+**App:** Fifty-Two Cards – Classic Card Games
 **Developer:** Moana Joseph
 **Contact:** ms.joseph1986\@gmail.com
 
 ## 1. Introduction
 
-Card Club is a collection of classic card games for iOS. This Privacy Policy explains how information may be collected, used and processed when you use the app.
+Fifty-Two Cards is a collection of classic card games for iOS. This Privacy Policy explains how information may be collected, used and processed when you use the app.
 
-Card Club is designed to allow users to play without creating a personal account.
+Fifty-Two Cards is designed to allow users to play without creating a personal account.
 
 ## 2. Information We Collect
 
-Card Club stores gameplay information locally on your device, including game statistics, preferences, achievements where applicable, and virtual chip balances.
+Fifty-Two Cards stores gameplay information locally on your device, including game statistics (such as wins and best streaks), preferences, achievements where applicable, and saved games.
 
 The app also integrates Google AdMob and Google's User Messaging Platform, which may collect and process information including:
 
@@ -29,7 +29,7 @@ Some of this information may be associated with a device identifier.
 
 ## 3. Advertising
 
-Card Club displays advertisements provided by Google AdMob.
+Fifty-Two Cards displays advertisements provided by Google AdMob.
 
 The app is configured to request non-personalised advertisements. However, Google and its advertising partners may still process information for advertising delivery, measurement, frequency capping, fraud prevention and related purposes.
 
@@ -39,7 +39,7 @@ For more information, visit [Google's Privacy Policy](https://policies.google.co
 
 ## 4. Advertising Consent and Privacy Choices
 
-Card Club uses Google's User Messaging Platform to manage applicable advertising consent requirements.
+Fifty-Two Cards uses Google's User Messaging Platform to manage applicable advertising consent requirements.
 
 Where required, users may be presented with options to manage their advertising privacy preferences.
 
@@ -47,35 +47,27 @@ Any tracking requiring permission under Apple's App Tracking Transparency framew
 
 ## 5. In-App Purchases
 
-Card Club offers an optional Remove Ads purchase.
+Fifty-Two Cards offers an optional Remove Ads purchase.
 
-Purchases are processed through Apple's StoreKit system. Card Club does not directly collect or store your credit card or payment details.
+Purchases are processed through Apple's StoreKit system. Fifty-Two Cards does not directly collect or store your credit card or payment details.
 
 Purchase entitlement information is used to determine whether advertisements should be displayed.
 
-## 6. Virtual Chips
+## 6. Game Statistics and Preferences
 
-Card Club includes virtual chips used for gameplay.
-
-Virtual chips are not real money, cannot be withdrawn, and have no cash redemption value.
-
-Virtual chip balances are stored locally on your device.
-
-## 7. Game Statistics and Preferences
-
-Card Club stores information such as game results, wins, losses, difficulty preferences and other gameplay settings locally on your device.
+Fifty-Two Cards stores information such as game results, wins, losses, difficulty preferences and other gameplay settings locally on your device.
 
 This information supports game functionality and the player statistics screen.
 
-## 8. Data Sharing
+## 7. Data Sharing
 
 Advertising-related information may be processed by Google and its advertising partners.
 
-Card Club does not independently sell personal information to advertisers.
+Fifty-Two Cards does not independently sell personal information to advertisers.
 
 Google's processing of information is governed by its applicable privacy policies and contractual terms.
 
-## 9. Data Retention
+## 8. Data Retention
 
 Locally stored game information generally remains on your device until it is reset or the app and its stored data are removed.
 
@@ -83,21 +75,21 @@ Information processed by Google is subject to Google's applicable retention prac
 
 Apple manages purchase records according to its own policies.
 
-## 10. Children's Privacy
+## 9. Children's Privacy
 
-Card Club is not designed to knowingly collect personal information directly from children.
+Fifty-Two Cards is not designed to knowingly collect personal information directly from children.
 
 Advertising and privacy requirements applicable to younger users will be considered when configuring the app's distribution and advertising settings.
 
-## 11. Security
+## 10. Security
 
-Card Club uses Apple's platform features for local storage and purchase processing.
+Fifty-Two Cards uses Apple's platform features for local storage and purchase processing.
 
 Third-party services may apply their own technical and organisational security measures.
 
 No method of electronic storage or transmission can be guaranteed completely secure.
 
-## 12. Your Privacy Rights
+## 11. Your Privacy Rights
 
 Depending on your location, you may have rights to access, correct, delete or restrict certain personal information.
 
@@ -105,14 +97,14 @@ You may contact the developer with privacy-related questions or requests.
 
 Information processed independently by Google or Apple may also be subject to their respective privacy controls and request procedures.
 
-## 13. Changes to This Policy
+## 12. Changes to This Policy
 
-This Privacy Policy may be updated when Card Club's features, advertising arrangements or applicable legal requirements change.
+This Privacy Policy may be updated when Fifty-Two Cards's features, advertising arrangements or applicable legal requirements change.
 
 The updated policy will be made available through the app's published privacy policy URL.
 
-## 14. Contact
+## 13. Contact
 
 **Developer:** Moana Joseph
-**Application:** Card Club – Classic Card Games
+**Application:** Fifty-Two Cards – Classic Card Games
 **Email:** ms.joseph1986\@gmail.com
